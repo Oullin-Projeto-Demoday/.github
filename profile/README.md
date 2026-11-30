@@ -2,7 +2,7 @@
 [![Origem](https://img.shields.io/badge/Origem-Projeto%20Demoday%20PROA-124f8c)](https://www.proa.org.br/)
 [![Licença](https://img.shields.io/badge/Licen%C3%A7a-A%20definir-777777)](#)
 
-## 📋 Sobre a plataforma
+##  Sobre a plataforma
 
 A **Oullin** é uma plataforma que aproxima pessoas com restrições alimentares e estabelecimentos preparados para oferecer refeições seguras e adequadas às suas necessidades.
 
@@ -10,13 +10,13 @@ O projeto nasceu para transformar uma busca que costuma ser confusa e pouco conf
 
 Com o **Titu**, nosso mascote, a proposta é tornar o cuidado com a alimentação mais acessível, acolhedor e humano.
 
-> "Comer bem também é cuidar de você." 💛
+> "Comer bem também é cuidar de você." 
 
 Conheça a demonstração: [Oullin](https://oullin-projeto-demoday.github.io/Oullin---Frontend/)
 
 ---
 
-## 🎯 Diretrizes estratégicas
+##  Diretrizes estratégicas
 
 A Oullin nasceu durante o **Projeto Demoday do Instituto PROA**. Nossa proposta é unir tecnologia, alimentação e empatia para ajudar pessoas a fazer escolhas mais seguras no dia a dia.
 
@@ -38,7 +38,7 @@ Construir uma plataforma reconhecida por facilitar o acesso à alimentação seg
 
 ---
 
-## 🛠️ Tecnologias utilizadas
+##  Tecnologias utilizadas
 
 ### Front-end web
 
@@ -69,7 +69,7 @@ Construir uma plataforma reconhecida por facilitar o acesso à alimentação seg
 
 ---
 
-## ✨ Principais recursos
+##  Principais recursos
 
 - Cadastro de restrições alimentares e preferências;
 - Busca de estabelecimentos próximos;
@@ -83,7 +83,7 @@ Construir uma plataforma reconhecida por facilitar o acesso à alimentação seg
 
 ---
 
-## 🧭 Experiências da Oullin
+##  Experiências da Oullin
 
 - **Aplicativo do cliente:** descoberta de estabelecimentos, busca de refeições, perfil, carrinho e pedidos;
 - **Portal do empreendedor:** cadastro do estabelecimento, envio de endereço e acesso ao painel administrativo;
@@ -91,12 +91,12 @@ Construir uma plataforma reconhecida por facilitar o acesso à alimentação seg
 
 ---
 
-## 🚀 Projeto principal
+##  Projeto principal
 
 O repositório concentra o aplicativo mobile em React Native/Expo e o portal web para empreendedores em React/Vite.
 
 ---
 
-## 👥 Organização
+## Organização
 
 Este espaço reúne os projetos e recursos desenvolvidos pela equipe da **Oullin** durante o Projeto Demoday do Instituto PROA.
